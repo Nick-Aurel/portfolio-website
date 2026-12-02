@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="logoTitle">
+  <title id="logoTitle">NM monogram mark</title>
+  <circle cx="32" cy="32" r="32" fill="#0f172a"/>
+  <circle cx="32" cy="32" r="27.5" fill="none" stroke="#f8fafc" stroke-width="2.25" opacity="0.92"/>
+  <g transform="translate(5 13.25) scale(0.208)" fill="none" stroke="#f8fafc" stroke-linejoin="miter" stroke-linecap="square">
+    <polyline points="0,180 0,0 120,180 120,0" stroke-width="9"/>
+    <polyline points="14,166 14,14 106,166 106,14" stroke-width="2" opacity="0.55"/>
+    <polyline points="140,180 140,0 200,100 260,0 260,180" stroke-width="9"/>
+    <polyline points="154,166 154,16 200,106 246,16 246,166" stroke-width="2" opacity="0.55"/>
+  </g>
+</svg>

@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects | Nick-Aurel Mugirashaka</title>
+  <link rel="stylesheet" href="styles/site.css">
+</head>
+<body>
+
+  <header class="site-top">
+    <div class="header-bar">
+      <figure class="site-logo">
+        <!-- Logo: designed by Nick-Aurel Mugirashaka, generated with AI (Cursor) -->
+        <a class="site-logo-link" href="index.html">
+          <img src="images/logo.svg" width="64" height="64" alt="NM monogram logo mark">
+        </a>
+      </figure>
+      <button id="nav-button" type="button" aria-label="Toggle navigation menu">
+        <img src="images/hamburger-icon.svg" width="32" height="32" alt="">
+      </button>
+    </div>
+
+    <nav id="nav-menu" class="site-nav hidden">
+      <menu>
+        <li><a href="index.html">Home</a></li>
+        <li><a class="current" href="projects.html">Projects</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="extracurriculars.html">Extracurriculars</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </menu>
+    </nav>
+
+    <aside class="site-header-social">
+      <p>
+        <a class="header-social-link" href="https://www.linkedin.com/in/nmugirashaka">LinkedIn</a>
+        <a class="header-social-link" href="https://github.com/Nick-Aurel">GitHub</a>
+      </p>
+    </aside>
+  </header>
+
+  <!-- Source: (original work) Nick-Aurel Mugirashaka  -->
+  <main>
+    <header class="page-hero">
+      <h1 class="page-title">Projects</h1>
+    </header>
+
+    <section class="page-intro">
+      <h2>Overview</h2>
+      <p>This page pulls together a few pieces of work that sit beside my résumé: hackathon prototyping, applied machine learning, and consulting-style analysis with real organizations and datasets. Each project moves from framing the problem to choosing an approach, checking results, and explaining them in plain language.</p>
+    </section>
+
+    <section class="project-card">
+      <header>
+        <h2 class="project-title">01. GhostBorder</h2>
+      </header>
+      <p class="project-tech">Next.js · DynamoDB · cryptographic identity vault · deployed on Vercel</p>
+      <p>Secure digital identity for cross-border use.</p>
+    </section>
+
+    <section class="project-card">
+      <header>
+        <h2 class="project-title">02. The Unofficial Guide</h2>
+      </header>
+      <p class="project-tech">RAG · ChromaDB · sentence-transformers</p>
+      <p>RAG system using ChromaDB and sentence-transformers, with a custom evaluation harness.</p>
+    </section>
+
+    <section class="project-card">
+      <header>
+        <h2 class="project-title">03. Always-On VC Analyst</h2>
+      </header>
+      <p class="project-tech">FastAPI · JWT auth · REST</p>
+      <p>FastAPI backend, JWT auth, 25+ REST endpoints.</p>
+    </section>
+
+    <section class="project-card">
+      <header>
+        <h2 class="project-title">04. BandSonic</h2>
+      </header>
+      <p class="project-tech">ML gesture-classification pipeline</p>
+      <p>ML gesture-classification pipeline; improved accuracy from 14% to 58% (4x baseline).</p>
+    </section>
+
+    <section class="project-card">
+      <header>
+        <h2 class="project-title">05. Provenance Guard</h2>
+      </header>
+      <p class="project-tech">REST API · weighted 3-signal ensemble</p>
+      <p>REST API using a weighted 3-signal ensemble to assess content provenance.</p>
+    </section>
+
+    <section class="project-card">
+      <header>
+        <h2 class="project-title">06. AI Hackathon venture research system (New York City)</h2>
+      </header>
+      <figure class="project-figure">
+        <!-- Source: (original work) Nick-Aurel Mugirashaka -->
+        <button id="thumb-hackathon" class="thumbnail-button" type="button" aria-label="Enlarge AI Hackathon team photo">
+          <img class="fit-width" src="images/ai_hackathon.jpeg" width="1200" height="800" alt="Hackathon team of five posing in front of an AI Hackathon event backdrop.">
+        </button>
+        <figcaption>Hackathon team photo — tap to enlarge</figcaption>
+      </figure>
+      <p>Problem: Innovation teams need decent startup intelligence without spending entire days chasing tabs. We explored automating discovery, research, synthesis, and light ongoing monitoring while keeping recommendations tied to sources people can verify.</p>
+      <section>
+        <h3>Approach</h3>
+        <p>We used a multi-agent style setup so parts of the pipeline could specialize (discovery vs. analysis vs. reporting). The flow pulled live startup signals, normalized them into fields, and produced short investment briefs: summary, strengths, risks, suggested next steps.</p>
+      </section>
+      <section>
+        <h3>Technical and product notes</h3>
+        <p>Accuracy mattered, but so did traceability. Outputs needed to show why a take was reasonable, not only what the model output. Work included data plumbing, modular design, and wording for people who skim.</p>
+      </section>
+      <section>
+        <h3>Iteration</h3>
+        <p>Hackathons reward shipping: get to a working demo fast, then tighten clarity under time pressure.</p>
+      </section>
+      <section>
+        <h3>Why it fits my profile</h3>
+        <p>Same general idea as ERP work and stakeholder training, but aimed at venture research instead of operations software.</p>
+      </section>
+    </section>
+
+    <section class="project-card">
+      <header>
+        <h2 class="project-title">07. Smart Library Occupancy Predictor</h2>
+      </header>
+      <figure class="project-figure">
+        <!-- Source: https://mann.library.cornell.edu/wp-content/uploads/2021/08/Reservable-Study-Pod.jpg (Mann Library Find a Space page) -->
+        <button id="thumb-library" class="thumbnail-button" type="button" aria-label="Enlarge Mann Library study area photo">
+          <img class="fit-width" src="images/mann-library-study-area.jpeg" width="1200" height="800" alt="A reservable study pod with desk, chair, and whiteboard in Mann Library.">
+        </button>
+        <figcaption>Mann Library study area — tap to enlarge</figcaption>
+      </figure>
+      <p>Source: <cite><a href="https://mann.library.cornell.edu/find-a-space">Mann Library, Cornell University</a></cite></p>
+      <p>Problem: Libraries go from empty to packed without much warning; students lose time reacting instead of choosing a better time slot.</p>
+      <p class="project-tech">Python · pandas · scikit-learn · time-series features</p>
+      <section>
+        <h3>Solution sketch</h3>
+        <p>A predictive pipeline that estimates how busy a library is likely to be from historical patterns (time of day, day of week, calendar effects) so people can pick study windows more deliberately.</p>
+      </section>
+      <section>
+        <h3>Technical direction</h3>
+        <p>Python, pandas, scikit-learn-style models, feature engineering from time-series signals, with some preference for interpretability alongside accuracy.</p>
+      </section>
+      <section>
+        <h3>Why it matters</h3>
+        <p>Same instinct as my operations internships: shave friction off everyday systems with data, stated assumptions, and outputs that are easy to act on.</p>
+      </section>
+    </section>
+
+    <section class="project-card">
+      <header>
+        <h2 class="project-title">08. BCEE consulting (Mann Deshi and strategy cases)</h2>
+      </header>
+      <figure class="project-figure">
+        <!-- Source: https://manndeshifoundation.org/ -->
+        <img class="fit-width" src="images/mann-deshi-foundation-logo.png" width="509" height="318" alt="Mann Deshi Foundation logo with a woman in a green headscarf and the words Mann Deshi Foundation.">
+      </figure>
+      <p>Source: <cite><a href="https://manndeshifoundation.org/">Mann Deshi Foundation</a></cite></p>
+      <figure class="project-figure">
+        <!-- Source: https://bceecornell.org/ -->
+        <img class="fit-width" src="images/bcee-logo.png" width="154" height="130" alt="Business Club for Emerging Economies at Cornell logo with a globe and business suit silhouette.">
+      </figure>
+      <p>Source: <cite><a href="https://bceecornell.org/">Business Club for Emerging Economies at Cornell (BCEE)</a></cite></p>
+      <p>These are résumé bullets turned into short stories.</p>
+      <section>
+        <h3>Engagements</h3>
+        <ul>
+          <li>Mann Deshi Foundation, sustainable fertilizer for female farmers in India: development context, adoption barriers, and recommendations that could scale.</li>
+          <li>Nike metaverse entry case: profitability, fit, and risk in a structured way, similar muscles to the Humans to Humans internship (market framing, investor logic).</li>
+        </ul>
+      </section>
+      <section>
+        <h3>Methods</h3>
+        <p>Secondary research, financial and strategy framing, scenarios, visuals that support a recommendation you could defend in a room.</p>
+      </section>
+    </section>
+
+    <section class="project-card">
+      <header>
+        <h2 class="project-title">09. Coffee Preference Prediction Model (Applied ML)</h2>
+      </header>
+      <figure class="project-figure">
+        <!-- Infographic: created by Nick-Aurel Mugirashaka, generated with AI (Cursor) -->
+        <button id="thumb-coffee" class="thumbnail-button" type="button" aria-label="Enlarge coffee preference prediction infographic">
+          <img class="fit-width" src="images/coffee-prediction-ml.png" width="1024" height="682" alt="Infographic for the Coffee Preference Prediction Model showing survey inputs, ROC and calibration curves, feature importance, and weekly preference trends.">
+        </button>
+        <figcaption>Coffee preference model infographic — tap to enlarge</figcaption>
+      </figure>
+      <p>Problem: Preferences feel fuzzy, but survey and behavior data often have pattern. The project asks whether we can model and evaluate taste predictions carefully, starting with coffee.</p>
+      <p class="project-tech">Python · pandas · scikit-learn · ROC-AUC · calibration · feature importance</p>
+      <section>
+        <h3>Technical outline</h3>
+        <p>Clean noisy survey inputs, build interpretable features, compare classifiers (for example logistic regression vs. tree-based models). Evaluation goes past accuracy to ROC-AUC, calibration, and feature importance so the model both predicts and points to what drove the prediction (brew method, additives, flavor notes).</p>
+      </section>
+      <section>
+        <h3>Course tie-in</h3>
+        <p>Matches Information Science coursework on ML literacy: when a model is trustworthy enough to inform judgment, not replace it.</p>
+      </section>
+    </section>
+
+    <section class="project-card">
+      <header>
+        <h2 class="project-title">10. Internship poster and ERP narrative (SafeComs / Thailand)</h2>
+      </header>
+      <figure class="project-figure">
+        <!-- Source: (original work) Nick-Aurel Mugirashaka -->
+        <button id="thumb-poster" class="thumbnail-button" type="button" aria-label="Enlarge internship poster presentation photo">
+          <img class="fit-width" src="images/poster-presentation.jpeg" width="1200" height="800" alt="Nick-Aurel presenting a poster at Cornell on ERP tech consulting from the Thailand internship.">
+        </button>
+        <figcaption>Internship poster presentation — tap to enlarge</figcaption>
+      </figure>
+  
+      <section>
+        <h3>Problem</h3>
+        <p>Clients needed business processes aligned with software so day-to-day operations and customer experience could improve together, not only a technical install.</p>
+      </section>
+      <section>
+        <h3>Intervention</h3>
+        <p>Customized and deployed Odoo; client meetings to map workflows; training so adoption stuck; presentations on productivity, bridging technical change and human habits.</p>
+      </section>
+      <section>
+        <h3>Outcome</h3>
+        <p><strong>About 25% customer satisfaction lift</strong> and clearer operational rhythm for client teams, documented on the résumé and summarized in poster form.</p>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="footer-copyright">© 2026 Nick-Aurel Mugirashaka</p>
+    <nav class="footer-bar">
+      <ul>
+        <li><a href="mailto:nm465@cornell.edu">Email</a></li>
+        <li><a href="https://github.com/Nick-Aurel">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/nmugirashaka">LinkedIn</a></li>
+        <!-- Source: (original work) Nick-Aurel Mugirashaka -->
+        <li><a href="images/NM_Resume.pdf" download="Nick-Aurel-Mugirashaka-Resume.pdf">Résumé (PDF)</a></li>
+      </ul>
+    </nav>
+  </footer>
+
+  <div id="modal-overlay" class="hidden">
+    <dialog id="modal" open>
+      <button id="close-x-button" class="close-x-button" type="button" aria-label="Close">×</button>
+      <!-- Source: (original work) Nick-Aurel Mugirashaka -->
+      <img id="modal-img-hackathon" class="modal-image hidden" src="images/ai_hackathon.jpeg" width="1200" height="800" alt="Hackathon team of five posing in front of an AI Hackathon event backdrop.">
+      <!-- Source: https://mann.library.cornell.edu/wp-content/uploads/2021/08/Reservable-Study-Pod.jpg (Mann Library Find a Space page) -->
+      <img id="modal-img-library" class="modal-image hidden" src="images/mann-library-study-area.jpeg" width="1200" height="800" alt="A reservable study pod with desk, chair, and whiteboard in Mann Library.">
+      <!-- Infographic: created by Nick-Aurel Mugirashaka, generated with AI (Cursor) -->
+      <img id="modal-img-coffee" class="modal-image hidden" src="images/coffee-prediction-ml.png" width="1024" height="682" alt="Infographic for the Coffee Preference Prediction Model showing survey inputs, ROC and calibration curves, feature importance, and weekly preference trends.">
+      <!-- Source: (original work) Nick-Aurel Mugirashaka -->
+      <img id="modal-img-poster" class="modal-image hidden" src="images/poster-presentation.jpeg" width="1200" height="800" alt="Nick-Aurel presenting a poster at Cornell on ERP tech consulting from the Thailand internship.">
+      <p id="modal-caption" class="modal-caption hidden">Project image</p>
+    </dialog>
+  </div>
+
+  <script src="scripts/jquery-3.7.1.js"></script>
+  <script src="scripts/site.js"></script>
+
+</body>
+</html>

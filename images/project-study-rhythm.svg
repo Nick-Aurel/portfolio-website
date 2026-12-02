@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="p2">
+  <title id="p2">Illustration of a simple analytics card with a weekly trend</title>
+  <rect width="640" height="360" fill="#0b1220"/>
+  <rect x="80" y="70" width="480" height="220" rx="18" fill="#111827" stroke="#334155" stroke-width="2"/>
+  <rect x="110" y="92" width="160" height="18" rx="6" fill="#334155"/>
+  <rect x="110" y="130" width="420" height="12" rx="6" fill="#1f2937"/>
+  <rect x="110" y="130" width="260" height="12" rx="6" fill="#38bdf8"/>
+  <polyline points="120,240 180,200 240,220 300,170 360,190 420,150 500,165" fill="none" stroke="#94a3b8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="500" cy="165" r="8" fill="#22c55e"/>
+</svg>

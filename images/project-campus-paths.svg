@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="p1">
+  <title id="p1">Illustration of a campus map with a highlighted walking route</title>
+  <rect width="640" height="360" fill="#0b1220"/>
+  <path d="M60 260c80-120 200-140 320-90s180 30 220 110" fill="none" stroke="#334155" stroke-width="10" stroke-linecap="round"/>
+  <path d="M80 250c70-100 190-120 300-75s200 40 240 105" fill="none" stroke="#38bdf8" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="120" cy="210" r="10" fill="#f8fafc"/>
+  <circle cx="520" cy="150" r="10" fill="#22c55e"/>
+  <rect x="240" y="60" width="160" height="40" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+  <rect x="270" y="72" width="100" height="16" rx="4" fill="#334155"/>
+</svg>
