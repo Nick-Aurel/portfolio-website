@@ -17,5 +17,5 @@ sentence-transformers, DynamoDB
 
 ## Contact
 GitHub: https://github.com/Nick-Aurel
-LinkedIn: [placeholder]
-Email: [placeholder]
+LinkedIn: www.linkedin.com/in/mugirashaka
+Email: nm465@cornell.edu
